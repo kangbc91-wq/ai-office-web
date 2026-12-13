@@ -5,9 +5,9 @@
  * 여기에는 "공개되어도 되는" 두 값만 둡니다.
  */
 window.AI_OFFICE_CONFIG = {
-  // Google Cloud Console → OAuth 웹 클라이언트 ID (서버의 GOOGLE_CLIENT_ID와 같은 값)
-  GOOGLE_CLIENT_ID: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+  // Google Cloud Console → OAuth 웹 클라이언트 ID (발급 후 설정)
+  GOOGLE_CLIENT_ID: "GOOGLE_CLIENT_ID_PENDING",
 
   // Render에 배포한 릴레이 서버 주소 (끝에 / 없이)
-  RELAY_BASE_URL: "https://YOUR-RELAY-SERVICE.onrender.com",
+  RELAY_BASE_URL: "https://ai-office-relay-yyn3.onrender.com",
 };
